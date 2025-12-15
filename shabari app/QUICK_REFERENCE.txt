@@ -1,0 +1,141 @@
+╔════════════════════════════════════════════════════════════╗
+║                                                            ║
+║     SRI SHABARI JEWELLERY - QUICK REFERENCE CARD          ║
+║                                                            ║
+╚════════════════════════════════════════════════════════════╝
+
+📱 MOBILE-FIRST APP (Works best on phone!)
+
+┌─────────────────────────────────────────────────────────┐
+│  DAILY WORKFLOW - Just 10 Seconds!                      │
+└─────────────────────────────────────────────────────────┘
+
+  1️⃣  Enter 4 rates (Gold/Silver - Without/With GST)
+  2️⃣  Check date & time (auto-filled)
+  3️⃣  Add message (optional)
+  4️⃣  Tap "Generate Poster"
+  5️⃣  Tap "Share to Group"
+  
+  ✅ DONE! Image posted to WhatsApp group!
+
+
+┌─────────────────────────────────────────────────────────┐
+│  TWO MAIN BUTTONS                                        │
+└─────────────────────────────────────────────────────────┘
+
+  🟢 Share to Group    → Downloads + Opens WhatsApp Group
+  🔵 Download Image    → Saves to device only
+
+
+┌─────────────────────────────────────────────────────────┐
+│  IMPORTANT NOTES                                         │
+└─────────────────────────────────────────────────────────┘
+
+  ⚠️  GST is NOT auto-calculated
+      → Enter all 4 values manually
+      → You control what shows
+
+  ⚠️  Date & Time cannot be typed
+      → Use picker only
+      → Prevents errors
+
+  ⚠️  Message is optional
+      → Leave empty = nothing shows
+      → Type text = shows in poster
+
+
+┌─────────────────────────────────────────────────────────┐
+│  WHAT'S IN THE POSTER?                                   │
+└─────────────────────────────────────────────────────────┘
+
+  📍 Logo (top)
+  📍 Title: SRI SHABARI JEWELLERY
+  📍 Subtitle: Gold & Silver Rate
+  📍 Without GST rates
+  📍 With GST rates  
+  📍 Date & Time
+  📍 Your custom message (if any)
+
+
+┌─────────────────────────────────────────────────────────┐
+│  FILES YOU NEED                                          │
+└─────────────────────────────────────────────────────────┘
+
+  📄 index.html    → Open this to use app
+  📄 styles.css    → Design file
+  📄 script.js     → Logic file
+  🖼️  logo.png      → YOUR LOGO (add this!)
+
+
+┌─────────────────────────────────────────────────────────┐
+│  FIRST TIME SETUP                                        │
+└─────────────────────────────────────────────────────────┘
+
+  1. Save your logo as "logo.png" in app folder
+  2. Open index.html
+  3. Test with sample rates
+  4. Share to WhatsApp
+  5. Bookmark for daily use
+
+
+┌─────────────────────────────────────────────────────────┐
+│  FOR MOBILE USE                                          │
+└─────────────────────────────────────────────────────────┘
+
+  📲 Copy all files to phone
+  📲 Open index.html with Chrome
+  📲 Use daily!
+
+
+┌─────────────────────────────────────────────────────────┐
+│  SAMPLE RATES FOR TESTING                                │
+└─────────────────────────────────────────────────────────┘
+
+  Gold (Without GST):  7250
+  Silver (Without GST): 95
+  Gold (With GST):     7468
+  Silver (With GST):    98
+  Message: விலை மாற்றத்திற்கு உட்பட்டது
+
+
+┌─────────────────────────────────────────────────────────┐
+│  NEED HELP?                                              │
+└─────────────────────────────────────────────────────────┘
+
+  📖 README.md         → Full documentation
+  📱 MOBILE_GUIDE.txt  → Mobile tips
+  🧪 TESTING_GUIDE.txt → Sample data
+  🚀 SETUP.html        → Visual setup
+
+
+┌─────────────────────────────────────────────────────────┐
+│  YOUR WHATSAPP GROUP                                     │
+└─────────────────────────────────────────────────────────┘
+
+  🔗 https://chat.whatsapp.com/E9IExGsSyZ47UpgSp394FG
+  
+  ✅ Already configured in app
+  ✅ Opens automatically when you share
+
+
+┌─────────────────────────────────────────────────────────┐
+│  POSTER DETAILS                                          │
+└─────────────────────────────────────────────────────────┘
+
+  Size:   1080 × 1920 pixels
+  Format: PNG (high quality)
+  Ratio:  9:16 (perfect for WhatsApp Status)
+  Style:  Professional gold jewellery theme
+
+
+╔════════════════════════════════════════════════════════════╗
+║                                                            ║
+║  🎯 GOAL: Generate & share rates in under 10 seconds!     ║
+║                                                            ║
+║  📱 Use on phone daily for best experience                ║
+║                                                            ║
+╚════════════════════════════════════════════════════════════╝
+
+
+Last Updated: December 15, 2025
+Created for: Sri Shabari Jewellery

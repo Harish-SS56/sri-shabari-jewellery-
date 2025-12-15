@@ -1,0 +1,207 @@
+═══════════════════════════════════════════════════════════
+  VERCEL DEPLOYMENT GUIDE
+  Sri Shabari Jewellery Rate Poster App
+═══════════════════════════════════════════════════════════
+
+📋 STEPS TO DEPLOY ON VERCEL:
+
+1️⃣  CREATE VERCEL ACCOUNT
+   ────────────────────────
+   - Go to: https://vercel.com
+   - Click "Sign Up"
+   - Sign up with GitHub (recommended) or Email
+   - Verify your email if needed
+
+
+2️⃣  INSTALL VERCEL CLI (Optional but recommended)
+   ────────────────────────────────────────────
+   Open PowerShell and run:
+   
+   npm install -g vercel
+
+   (Skip if you prefer web interface)
+
+
+3️⃣  DEPLOY VIA WEB INTERFACE (Easiest Method)
+   ──────────────────────────────────────────
+
+   A. Go to: https://vercel.com/new
+   
+   B. Choose deployment method:
+      - "Import Git Repository" (if code is on GitHub)
+      - OR "Deploy from Template"
+      - OR drag & drop your folder
+   
+   C. For direct upload:
+      1. Click "Browse" or drag folder
+      2. Select: C:\Users\ASUS\OneDrive\Desktop\shabari app
+      3. Click "Upload"
+   
+   D. Configure project:
+      - Project Name: srishabarijewelleryprice
+      - Framework Preset: Other
+      - Root Directory: ./
+      - Build Command: (leave empty)
+      - Output Directory: ./
+   
+   E. Click "Deploy"
+   
+   F. Wait 30-60 seconds
+   
+   G. Your app is live! 🎉
+
+
+4️⃣  DEPLOY VIA COMMAND LINE (Alternative)
+   ──────────────────────────────────────
+
+   A. Open PowerShell
+   
+   B. Navigate to your folder:
+      cd "C:\Users\ASUS\OneDrive\Desktop\shabari app"
+   
+   C. Login to Vercel:
+      vercel login
+   
+   D. Deploy:
+      vercel
+   
+   E. Follow prompts:
+      - Set up and deploy? Yes
+      - Which scope? (Your account)
+      - Link to existing project? No
+      - Project name: srishabarijewelleryprice
+      - Directory: ./
+      
+   F. Production deployment:
+      vercel --prod
+
+
+5️⃣  CUSTOM DOMAIN SETUP
+   ────────────────────
+
+   Your app will get a free URL like:
+   https://srishabarijewelleryprice.vercel.app
+
+   To use custom domain (e.g., srishabarijewellery.com):
+   
+   A. Go to project dashboard on Vercel
+   
+   B. Click "Settings" → "Domains"
+   
+   C. Add your custom domain
+   
+   D. Follow DNS configuration instructions
+   
+   E. Wait for DNS propagation (5-30 minutes)
+
+
+6️⃣  AVAILABLE DOMAIN OPTIONS
+   ─────────────────────────
+
+   FREE Vercel subdomain (automatic):
+   - srishabarijewelleryprice.vercel.app
+   - sri-shabari-jewellery.vercel.app
+   - shabari-rates.vercel.app
+
+   Custom domain (requires purchase):
+   - srishabarijewellery.com
+   - shabariratestoday.com
+   - Any domain you own
+
+
+7️⃣  AFTER DEPLOYMENT
+   ─────────────────
+
+   ✅ Your app is live at: [URL will show after deploy]
+   
+   ✅ Test on mobile phone
+   
+   ✅ Share the link
+   
+   ✅ Bookmark on mobile home screen
+
+
+8️⃣  UPDATE YOUR APP (Future Changes)
+   ─────────────────────────────────
+
+   Method 1 - Via Web:
+   - Make changes to your local files
+   - Go to Vercel dashboard
+   - Click "Deployments" → "Redeploy"
+   
+   Method 2 - Via CLI:
+   - Make changes to files
+   - Run: vercel --prod
+   - Done!
+
+
+9️⃣  IMPORTANT NOTES
+   ───────────────
+
+   ⚠️  Make sure logo.png, gold.jpg, silver.jpg are in folder
+   
+   ⚠️  Test locally first before deploying
+   
+   ⚠️  Free Vercel plan includes:
+       - Unlimited deployments
+       - 100GB bandwidth/month
+       - Automatic HTTPS
+       - Global CDN
+   
+   ✅  Your app will work perfectly on mobile
+   
+   ✅  All features will work (WhatsApp share, download, etc.)
+
+
+🔟  QUICK DEPLOY (Fastest Way)
+   ──────────────────────────
+
+   1. Go to: https://vercel.com/new
+   2. Drag your "shabari app" folder to browser
+   3. Click "Deploy"
+   4. Done! ✅
+
+
+📱  MOBILE ACCESS AFTER DEPLOYMENT
+   ────────────────────────────────
+
+   1. Open the Vercel URL on your phone
+   2. Bookmark it
+   3. Add to home screen for quick access
+   4. Use daily for posting rates!
+
+
+🆘  NEED HELP?
+   ──────────
+
+   Vercel Docs: https://vercel.com/docs
+   Support: support@vercel.com
+
+
+═══════════════════════════════════════════════════════════
+                    RECOMMENDED APPROACH
+═══════════════════════════════════════════════════════════
+
+🎯 EASIEST METHOD (5 minutes):
+
+1. Go to: https://vercel.com
+2. Sign up with email or GitHub
+3. Click "Add New" → "Project"
+4. Drag and drop your "shabari app" folder
+5. Project name: srishabarijewelleryprice
+6. Click "Deploy"
+7. ✅ DONE!
+
+Your URL: https://srishabarijewelleryprice.vercel.app
+
+
+═══════════════════════════════════════════════════════════
+                         READY TO DEPLOY!
+═══════════════════════════════════════════════════════════
+
+All configuration files are ready:
+✅ vercel.json (configuration)
+✅ .vercelignore (ignore unnecessary files)
+✅ All app files (HTML, CSS, JS, images)
+
+Just follow the steps above and your app will be live! 🚀

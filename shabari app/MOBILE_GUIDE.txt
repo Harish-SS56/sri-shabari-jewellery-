@@ -1,0 +1,147 @@
+📱 MOBILE USAGE GUIDE
+=====================
+
+This app is DESIGNED FOR MOBILE PHONE usage primarily.
+
+## ✅ How to Use on Mobile:
+
+### Step 1: Open the App
+- Transfer all files to your phone
+- Open `index.html` with Chrome browser
+- Bookmark it for daily use
+
+### Step 2: Enter Today's Rates
+1. Gold rate (Without GST): Type the rate
+2. Silver rate (Without GST): Type the rate  
+3. Gold rate (With GST): Type the rate
+4. Silver rate (With GST): Type the rate
+
+⚠️ GST values are NOT calculated - enter manually!
+
+### Step 3: Set Date & Time
+- Tap DATE field → Calendar opens → Select today
+- Tap TIME field → Time picker opens → Select current time
+- Default is today's date and current time
+
+### Step 4: Add Message (Optional)
+- Type any message in Tamil/English/Emojis
+- Examples:
+  * விலை மாற்றத்திற்கு உட்பட்டது
+  * விலை ⬆ ஏறுமுகமாக உள்ளது
+  * 🔔 Daily Update
+
+### Step 5: Generate Poster
+- Tap "Generate Poster" button
+- Wait 2-3 seconds
+- Preview will show below
+
+### Step 6: Share to WhatsApp Group
+- Tap "Share to Group" button
+- Image downloads automatically
+- WhatsApp opens with your group
+- Tap attachment icon (📎)
+- Select the downloaded image
+- Send to group
+
+### Alternative: Download Only
+- Tap "Download Image" button
+- Image saves to Downloads folder
+- Share later from gallery
+
+
+## 🔄 Daily Workflow (10 seconds):
+
+1. Open app → 2. Enter rates → 3. Generate → 4. Share to Group
+
+Done! ✅
+
+
+## 💡 Pro Tips for Mobile:
+
+✓ Save bookmark to home screen for quick access
+✓ Keep Chrome browser updated
+✓ Clear downloads folder weekly
+✓ Use landscape mode if text feels small
+✓ Double-tap to zoom preview if needed
+
+
+## 📱 Tested Browsers:
+
+✅ Chrome (Best)
+✅ Samsung Internet
+✅ Edge
+✅ Firefox
+⚠️ Safari (iOS) - may need permissions
+
+
+## ⚠️ Common Mobile Issues:
+
+**Download not working?**
+→ Check browser download permissions
+→ Check storage space
+→ Try Chrome browser
+
+**WhatsApp not opening?**
+→ Make sure WhatsApp is installed
+→ Update WhatsApp to latest version
+→ Check if group link works in WhatsApp first
+
+**Date/Time picker not showing?**
+→ Update Chrome browser
+→ Tap directly on the input field
+
+**Tamil text showing as boxes?**
+→ Copy-paste Tamil text
+→ Try Chrome browser (best Tamil support)
+
+
+## 📲 Best Practice:
+
+1. Morning: Open app on phone
+2. Enter today's rates
+3. Generate poster
+4. Share to WhatsApp group
+5. Close app
+
+Repeat daily! Simple! 🎉
+
+
+## 🔗 WhatsApp Group:
+
+Your group link is already configured in the app:
+https://chat.whatsapp.com/E9IExGsSyZ47UpgSp394FG
+
+When you tap "Share to Group", this group opens automatically.
+
+
+## 📞 Quick Troubleshooting:
+
+Problem: Nothing happens when I tap buttons
+Solution: Reload the page, try again
+
+Problem: Image looks blurry in preview
+Solution: Ignore preview, downloaded image is high quality
+
+Problem: Can't type in rate fields
+Solution: Tap directly in the white input box
+
+Problem: Want to change rates after generating
+Solution: Tap "Edit Details" button at bottom
+
+
+## ✨ Mobile-First Features:
+
+✓ Large tap-friendly buttons
+✓ No tiny text
+✓ Smooth scrolling
+✓ Auto-zoom on input focus
+✓ Native date/time pickers
+✓ Direct group sharing
+✓ Optimized for 4G/5G speed
+✓ Works offline after first load
+
+
+═══════════════════════════════════════
+This app is perfect for daily mobile use!
+Use it every morning to post your rates! 📱✨
+═══════════════════════════════════════

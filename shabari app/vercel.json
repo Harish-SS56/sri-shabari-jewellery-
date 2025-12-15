@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "name": "sri-shabari-jewellery-price",
+  "builds": [
+    {
+      "src": "**",
+      "use": "@vercel/static"
+    }
+  ],
+  "routes": [
+    {
+      "src": "/(.*)",
+      "dest": "/$1"
+    }
+  ]
+}

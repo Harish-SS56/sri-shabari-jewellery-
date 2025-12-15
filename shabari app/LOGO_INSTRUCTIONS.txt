@@ -1,0 +1,19 @@
+📝 LOGO SETUP INSTRUCTIONS
+============================
+
+1. Save the logo image you provided as "logo.png" in this folder
+   Location: c:\Users\ASUS\OneDrive\Desktop\shabari app\
+
+2. The logo should be:
+   - PNG format with transparent background (recommended)
+   - Reasonable resolution (500-1000px width recommended)
+   - The swan design with "SRI SHABARI JEWELLERY" text
+
+3. Once added, the logo will automatically appear in:
+   - The app header
+   - The generated poster (top center)
+
+Alternative:
+If you want to use a different filename, update these files:
+- index.html: line with <img src="logo.png">
+- script.js: line with logoImg.src = 'logo.png'

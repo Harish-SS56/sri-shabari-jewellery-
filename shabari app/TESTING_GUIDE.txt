@@ -1,0 +1,137 @@
+🧪 TESTING GUIDE
+================
+
+Use these sample values to test the application:
+
+## Sample Data Set 1 (Regular)
+---------------------------
+Without GST:
+- Gold: 7250
+- Silver: 95
+
+With GST:
+- Gold: 7468
+- Silver: 98
+
+Custom Message:
+விலை மாற்றத்திற்கு உட்பட்டது
+
+
+## Sample Data Set 2 (High Values)
+--------------------------------
+Without GST:
+- Gold: 7850
+- Silver: 102
+
+With GST:
+- Gold: 8085
+- Silver: 105
+
+Custom Message:
+விலை ⬆ ஏறுமுகமாக உள்ளது
+Subject to market changes
+
+
+## Sample Data Set 3 (With Emoji)
+-------------------------------
+Without GST:
+- Gold: 7125
+- Silver: 89
+
+With GST:
+- Gold: 7340
+- Silver: 92
+
+Custom Message:
+🔔 Daily Rate Update
+✨ Best Quality Assured
+📞 Call for more details
+
+
+## Sample Data Set 4 (No Message)
+-------------------------------
+Without GST:
+- Gold: 7300
+- Silver: 94
+
+With GST:
+- Gold: 7519
+- Silver: 97
+
+Custom Message:
+(Leave empty)
+
+
+## Test Checklist
+--------------
+☐ Enter all four rates
+☐ Change date using calendar picker
+☐ Change time using time picker
+☐ Try with custom message
+☐ Try without custom message
+☐ Generate poster
+☐ Check preview looks correct
+☐ Test download button
+☐ Test WhatsApp share (on mobile)
+☐ Test edit button
+☐ Try Tamil text
+☐ Try English text
+☐ Try emojis
+☐ Try multi-line message
+
+
+## Expected Results
+-----------------
+✓ Logo appears at top center
+✓ "SRI SHABARI JEWELLERY" title visible
+✓ "Gold & Silver Rate" subtitle visible
+✓ Both sections clearly labeled
+✓ All rates displayed with ₹ symbol
+✓ Date in DD-MM-YYYY format
+✓ Time in 12-hour format with AM/PM
+✓ Custom message appears only when entered
+✓ Image is 9:16 aspect ratio
+✓ Text is clearly readable
+✓ Professional appearance
+✓ No overlapping text
+✓ Proper spacing throughout
+
+
+## Browser Testing
+----------------
+Test on:
+☐ Chrome (mobile)
+☐ Chrome (desktop)
+☐ Edge (desktop)
+☐ Safari (iOS) - if available
+☐ Samsung Internet - if available
+
+
+## Device Testing
+---------------
+☐ Android phone
+☐ iPhone (if available)
+☐ Tablet
+☐ Desktop/Laptop
+
+
+## Common Issues & Solutions
+--------------------------
+Issue: Logo not showing
+→ Add logo.png file to folder
+
+Issue: Can't select date/time
+→ Click on the input field
+→ Use latest browser version
+
+Issue: WhatsApp share not working
+→ Try on mobile device
+→ Use Download button as alternative
+
+Issue: Tamil text shows as boxes
+→ Use Chrome browser
+→ Copy-paste Tamil text correctly
+
+Issue: Generated button stuck
+→ Refresh page
+→ Check browser console for errors
